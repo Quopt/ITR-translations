@@ -1,0 +1,3175 @@
+{
+ "_copyright": {
+  "value": "Copyright (C) 2018-2026 Quopt IT Services B.V. SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-Quopt-Commercial. Dual licensed under the GNU Affero General Public License version 3 or a commercial licence from Quopt IT Services B.V. See LICENSE and LICENSING.md."
+ },
+ "#AdminInterfaceNewSessionEditorDiv.NewSessionMenu": {
+  "originalValue": "New session",
+  "value": "Nouvelle session",
+  "valueAsOriginal": "N"
+ },
+ "#AdminInterfaceNewSessionEditorDiv.NewSessionMenu2": {
+  "originalValue": "New session",
+  "value": "Nouvelle session",
+  "valueAsOriginal": "N"
+ },
+ "#AdminInterfaceScreenTemplateEditor.EditMenu": {
+  "originalValue": "Edit test screen templates",
+  "value": "Modifier les mod\u00e8les d'\u00e9cran de test",
+  "valueAsOriginal": "N"
+ },
+ "#AdminInterfaceTestTemplateEditor.EditMenu": {
+  "originalValue": "Edit test definitions",
+  "value": "Modifier les d\u00e9finitions de test",
+  "valueAsOriginal": "N"
+ },
+ "#BatteryListerController.ListMenu": {
+  "originalValue": "Edit test batteries",
+  "value": "Modifier les piles d'essai",
+  "valueAsOriginal": "N"
+ },
+ "#ConsultantListerController.ConsultantsMenu": {
+  "originalValue": "Manage consultants",
+  "value": "G\u00e9rer les consultants",
+  "valueAsOriginal": "N"
+ },
+ "#CustomerSettingsController.Menu": {
+  "originalValue": "Customer settings",
+  "value": "Param\u00e8tres clients",
+  "valueAsOriginal": "N"
+ },
+ "#GroupSessionListerController.GroupSessionArchivedMenu": {
+  "originalValue": "Group sessions archive",
+  "value": "Archive des sessions de groupe",
+  "valueAsOriginal": "N"
+ },
+ "#GroupSessionListerController.GroupSessionMenu": {
+  "originalValue": "Group sessions",
+  "value": "S\u00e9ances de groupe",
+  "valueAsOriginal": "N"
+ },
+ "#GroupSessionListerController.GroupSessionReadyMenu": {
+  "originalValue": "Group sessions",
+  "value": "S\u00e9ances de groupe",
+  "valueAsOriginal": "N"
+ },
+ "#ITSResetPasswordEditor.Menu": {
+  "originalValue": "Reset password",
+  "value": "R\u00e9initialiser le mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "#MailTemplateEditorController.MyMailTemplatesMenu": {
+  "originalValue": "My e-mail templates",
+  "value": "Mes mod\u00e8les de courriel",
+  "valueAsOriginal": "N"
+ },
+ "#MailTemplateEditorController.OrganisationMailTemplatesMenu": {
+  "originalValue": "Manage e-mail templates",
+  "value": "G\u00e9rer les mod\u00e8les de courrier \u00e9lectronique",
+  "valueAsOriginal": "N"
+ },
+ "#MailTemplateEditorController.ServerMailTemplatesMenu": {
+  "originalValue": "Manage server e-mail templates",
+  "value": "G\u00e9rer les mod\u00e8les d'e-mail serveur",
+  "valueAsOriginal": "N"
+ },
+ "#OrganisationListerController.OrganisationsMenu": {
+  "originalValue": "Manage organisations",
+  "value": "G\u00e9rer les organisations",
+  "valueAsOriginal": "N"
+ },
+ "#PersonListerController.PersonArchivedMenu": {
+  "originalValue": "Show archived candidates",
+  "value": "Afficher les candidats archiv\u00e9s",
+  "valueAsOriginal": "N"
+ },
+ "#PersonListerController.PersonMenu": {
+  "originalValue": "Show active candidates",
+  "value": "Afficher les candidats actifs",
+  "valueAsOriginal": "N"
+ },
+ "#ReportTemplateInterfaceSessionEdit.EditMenu": {
+  "originalValue": "Edit report definitions",
+  "value": "Modifier les d\u00e9finitions de rapport",
+  "valueAsOriginal": "N"
+ },
+ "#ReportTemplateLocalPublisherController.LocalPublisherMenu": {
+  "originalValue": "Publish report templates",
+  "value": "Publier des mod\u00e8les de rapport",
+  "valueAsOriginal": "N"
+ },
+ "#ScreenTemplateLocalPublisherController.LocalPublisherMenu": {
+  "originalValue": "Publish screen templates",
+  "value": "Publier des mod\u00e8les d'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "#ServerSettingsController.Menu": {
+  "originalValue": "Server settings",
+  "value": "Param\u00e8tres du serveur",
+  "valueAsOriginal": "N"
+ },
+ "#SessionListerController.SessionArchivedMenu": {
+  "originalValue": "Show archived sessions",
+  "value": "Afficher les sessions archiv\u00e9es",
+  "valueAsOriginal": "N"
+ },
+ "#SessionListerController.SessionDoneMenu": {
+  "originalValue": "Show report ready sessions",
+  "value": "Afficher les sessions pr\u00eates pour le rapport",
+  "valueAsOriginal": "N"
+ },
+ "#SessionListerController.SessionInProgressMenu": {
+  "originalValue": "Show in progress sessions",
+  "value": "Afficher les sessions en cours",
+  "valueAsOriginal": "N"
+ },
+ "#SessionListerController.SessionReadyMenu": {
+  "originalValue": "Show sessions ready for test taking",
+  "value": "Afficher les sessions pr\u00eates pour la prise de test",
+  "valueAsOriginal": "N"
+ },
+ "#TestTemplateLocalPublisherController.LocalPublisherMenu": {
+  "originalValue": "Publish test templates",
+  "value": "Publier des mod\u00e8les de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceAdminInterfaceSettingsDropdownButton": {
+  "originalValue": "\n                Select what you want to do\n            ",
+  "value": "\n                S\u00e9lectionnez ce que vous voulez faire\n            ",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceAdminInterfaceSettingsDropdownButtonItemsManageConsultants": {
+  "originalValue": "Manage consultants",
+  "value": "G\u00e9rer les consultants",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceAdminInterfaceSettingsDropdownButtonItemsManageOrganisations": {
+  "originalValue": "Manage organisations",
+  "value": "G\u00e9rer les organisations",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceAdminInterfaceSettingsDropdownButtonItemsResetPassword": {
+  "originalValue": "Change my password",
+  "value": "Modifier mon mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateBirthDateLabel": {
+  "originalValue": "Birthdate",
+  "value": "date",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateFirstNameLabel": {
+  "originalValue": "First name",
+  "value": "pr\u00e9nom",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateFor": {
+  "originalValue": "Enter the e-mail address or login of the candidate",
+  "value": "Entrez l'adresse e-mail ou la connexion du candidat",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateForLabel": {
+  "originalValue": "Candidate\n                e-mail address or login",
+  "value": "candidat\n                adresse e-mail ou connexion",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateInitialsLabel": {
+  "originalValue": "Initials",
+  "value": "Initiales",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateLastNameLabel": {
+  "originalValue": "Last name",
+  "value": "Nom de famille",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidatePasswordLabel": {
+  "originalValue": "Please enter a password.",
+  "value": "S'il vous pla\u00eet entrer un mot de passe.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateSexFemaleLabel": {
+  "originalValue": "Female",
+  "value": "f\u00e9minin",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateSexLabel": {
+  "originalValue": "Sex",
+  "value": "Sexe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateSexMaleLabel": {
+  "originalValue": "Male",
+  "value": "m\u00e2le",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionCandidateSexUnknownLabel": {
+  "originalValue": "Unknown or gender neutral",
+  "value": "Inconnu ou non sexiste",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionDescriptionFor": {
+  "originalValue": "Enter a session description",
+  "value": "Entrez une description de session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionDescriptionLabel": {
+  "originalValue": "Session\n                description",
+  "value": "session\n                description",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionDescriptionTT": {
+  "originalValue": "Please enter a session description.",
+  "value": "Veuillez entrer une description de session.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionEndDateEnforcedLabel": {
+  "originalValue": "Stop the session when still in progress at this date and time",
+  "value": "Arr\u00eater la session lorsqu'il est encore en cours \u00e0 cette date et \u00e0 cette heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionEndDateLabel": {
+  "originalValue": "Session cannot start <b>after</b> this date &amp; time",
+  "value": "La session ne peut pas commencer <b>apr\u00e8s</b> cette date et l'heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionHeader": {
+  "originalValue": "Change candidate session",
+  "value": "Modifier la session des candidats",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionSaveButtonLabel": {
+  "originalValue": "Save session",
+  "value": "Enregistrer la session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionStartButtonLabel": {
+  "originalValue": "Reset password and start session now",
+  "value": "R\u00e9initialisez le mot de passe et commencez la session maintenant",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionStartDateLabel": {
+  "originalValue": "Session cannot start <b>before</b> this date &amp; time",
+  "value": "La session ne peut pas commencer <b>avant</b> cette date et l'heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsIncludeOtherLanguagesLabel": {
+  "originalValue": "Include tests in other languages",
+  "value": "Inclure des tests dans d'autres langues",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsInputListLabel": {
+  "originalValue": "Tests in this session",
+  "value": "Tests dans cette session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsSelectionC1": {
+  "originalValue": "No tests added yet",
+  "value": "Aucun test n'a encore \u00e9t\u00e9 ajout\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsSelectionH1": {
+  "originalValue": "Test name",
+  "value": "Nom du test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsSelectionH2": {
+  "originalValue": "Test language",
+  "value": "Langue de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsSelectionH3": {
+  "originalValue": "Norm 1",
+  "value": "Norme 1",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsSelectionH4": {
+  "originalValue": "Norm 2",
+  "value": "Norme 2",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsSelectionH5": {
+  "originalValue": "Norm 3",
+  "value": "Norme 3",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceChangeSessionTestsSelectionH6": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceChangeSessionWarningExistsLabel": {
+  "originalValue": "Please note : The candidate you have selected is already known. The session will be added as usual, the password and other data of the candidate will be updated. ",
+  "value": "Veuillez noter que le candidat que vous avez s\u00e9lectionn\u00e9 est d\u00e9j\u00e0 connu. La session sera ajout\u00e9e comme d'habitude, le mot de passe et d'autres donn\u00e9es du candidat seront mis \u00e0 jour.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceCompanyHailingHeading": {
+  "originalValue": "Welcome to&nbsp;",
+  "value": "Bienvenue \u00e0 &nbsp;",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceCreditManagementBody": {
+  "originalValue": "You have <label class=\"alert-info\" id=\"AdminInterfaceCreditManagementBodyAmount\">-</label>\n\t\t\tcredit units left in your system.<br>",
+  "value": "Vous avez <label class=\"alert-info\" id=\"AdminInterfaceCreditManagementBodyAmount\"></label> des unit\u00e9s de cr\u00e9dit laiss\u00e9es dans votre syst\u00e8me.<br>",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceCreditManagementBodyAmount": {
+  "originalValue": "-",
+  "value": "-",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceCreditManagementHeader": {
+  "originalValue": "Credit\n\t\t\t\tmanagement",
+  "value": "Gestion du cr\u00e9dit",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceCreditManagementOrderButton": {
+  "originalValue": "Order\n\t\t\t\tcredits",
+  "value": "Cr\u00e9dits de commande",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceCreditManagementViewButton": {
+  "originalValue": "View usage",
+  "value": "Afficher l'utilisation",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionChangeLabel": {
+  "originalValue": "Change session",
+  "value": "S\u00e9ance de changement",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditAddTestLabel": {
+  "originalValue": "Add another test",
+  "value": "Ajouter un autre test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditArchive": {
+  "originalValue": "Archive this session",
+  "value": "Archivez cette session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditCheckAnswers": {
+  "originalValue": "Check answers",
+  "value": "V\u00e9rifier les r\u00e9ponses",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditDelete": {
+  "originalValue": "Delete this session",
+  "value": "Supprimer cette session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditDeleteTest": {
+  "originalValue": "Delete test",
+  "value": "Supprimer le test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditHeader": {
+  "originalValue": "Candidate session",
+  "value": "S\u00e9ance des candidats",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditReportTest": {
+  "originalValue": "Test reports",
+  "value": "Rapports d'essai",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditResendInvitationIcon": {
+  "originalValue": "Reset password and resend",
+  "value": "R\u00e9initialisez le mot de passe et renvoyez",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditResendInvitationIconNoReset": {
+  "originalValue": "Resend invitation",
+  "value": "Renvoyez l'invitation",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditStartNowIcon": {
+  "originalValue": "Reset password and start now",
+  "value": "R\u00e9initialisez le mot de passe et commencez d\u00e8s maintenant",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditTestScores": {
+  "originalValue": "Test scores",
+  "value": "R\u00e9sultats",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceEditSessionEditViewResults": {
+  "originalValue": "View answers",
+  "value": "Afficher les r\u00e9ponses",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionAccordionLabel": {
+  "originalValue": "Session validity",
+  "value": "Validit\u00e9 de la session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionArchive": {
+  "originalValue": "Archive this session",
+  "value": "Archivez cette session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionArchive-Alllabel": {
+  "originalValue": "\n                            Archive this group session and all related person sessions\n                        ",
+  "value": "Archivez cette session de groupe et toutes les sessions de personnes apparent\u00e9es",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionArchive-CloseButton": {
+  "originalValue": "Close",
+  "value": "fermer",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionArchive-OnlyThislabel": {
+  "originalValue": "\n                            Archive only this group sessions\n                        ",
+  "value": "Archivez uniquement les sessions de groupe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionArchive-Unstartedlabel": {
+  "originalValue": "\n                            Archive this group session and all related UNSTARTED person sessions\n                        ",
+  "value": "Archivez cette session de groupe et toutes les sessions de personnes UNSTARTED connexes",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionArchive-buttonlabel": {
+  "originalValue": "Archive group sessions",
+  "value": "S\u00e9ances de groupe d'archives",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionArchiveLabel": {
+  "originalValue": "What do you want to archive?",
+  "value": "Que voulez-vous archiver?",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionCandidateFor": {
+  "originalValue": "Enter the e-mail addresses or logins of the candidates in this group",
+  "value": "Entrez les adresses e-mail ou les connexions des candidats de ce groupe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionCandidateForLabel": {
+  "originalValue": "Candidate\n                e-mail addresses or logins",
+  "value": "candidat\n                adresses e-mail ou connexions",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDelete": {
+  "originalValue": "Delete this session",
+  "value": "Supprimer cette session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDelete-Alllabel": {
+  "originalValue": "\n                            Delete this group session and all related person sessions\n                        ",
+  "value": "Supprimer cette session de groupe et toutes les sessions de personnes apparent\u00e9es",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDelete-CloseButton": {
+  "originalValue": "Close",
+  "value": "fermer",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDelete-OnlyThislabel": {
+  "originalValue": "\n                            Delete only this group sessions\n                        ",
+  "value": "Supprimer uniquement ces sessions de groupe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDelete-Unstartedlabel": {
+  "originalValue": "\n                            Delete this group session and all related UNSTARTED person sessions\n                        ",
+  "value": "Supprimer cette session de groupe et toutes les sessions de personnes UNSTARTED connexes",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDelete-buttonlabel": {
+  "originalValue": "Delete group sessions",
+  "value": "Supprimer les sessions de groupe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDeleteLabel": {
+  "originalValue": "What do you want to delete?",
+  "value": "Que voulez-vous supprimer?",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDescriptionFor": {
+  "originalValue": "Enter a session description",
+  "value": "Entrez une description de session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDescriptionLabel": {
+  "originalValue": "Group session\n                description",
+  "value": "S\u00e9ance de groupe\n                description",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionDescriptionTT": {
+  "originalValue": "Please enter a description for this group session.",
+  "value": "Veuillez entrer une description pour cette session de groupe.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionEndDateEnforcedLabel": {
+  "originalValue": "Stop the session when still in progress at this date and time",
+  "value": "Arr\u00eater la session lorsqu'il est encore en cours \u00e0 cette date et \u00e0 cette heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionEndDateLabel": {
+  "originalValue": "Session cannot start <b>after</b> this date &amp; time",
+  "value": "La session ne peut pas commencer <b>apr\u00e8s</b> cette date et l'heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionHeader": {
+  "originalValue": "Create or change group session",
+  "value": "Cr\u00e9er ou modifier la session de groupe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionInviteButton-Label": {
+  "originalValue": "Send e-mail invitations",
+  "value": "Envoyer des invitations par e-mail",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionLoginOverview-CloseButton": {
+  "originalValue": "Close",
+  "value": "fermer",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionLoginOverviewLabel": {
+  "originalValue": "User id and password overview for this group session",
+  "value": "Aper\u00e7u de l'identifiant utilisateur et du mot de passe pour cette session de groupe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionMailMeLabel": {
+  "originalValue": "Mail me when this session completes at",
+  "value": "Envoyez-moi un message lorsque cette session se termine \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionNotificationLabel": {
+  "originalValue": "Session notification settings",
+  "value": "Param\u00e8tres de notification de session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionOverviewButton-Label": {
+  "originalValue": "Show user id and password overview",
+  "value": "Afficher l'aper\u00e7u de l'identifiant utilisateur et du mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionRemarksLabel": {
+  "originalValue": "Remarks",
+  "value": "Remarques",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionSaveButtonLabel": {
+  "originalValue": "Save session",
+  "value": "Enregistrer la session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionShowRelatedButton": {
+  "originalValue": "Show related person sessions",
+  "value": "Afficher les sessions de personnes li\u00e9es",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionStartDateLabel": {
+  "originalValue": "Session cannot start <b>before</b> this date &amp; time",
+  "value": "La session ne peut pas commencer <b>avant</b> cette date et l'heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsIncludeOtherLanguagesLabel": {
+  "originalValue": "Include tests in other languages",
+  "value": "Inclure des tests dans d'autres langues",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsInputListLabel": {
+  "originalValue": "Tests in these group sessions",
+  "value": "Tests dans ces sessions de groupe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsSelectionC1": {
+  "originalValue": "No tests added yet",
+  "value": "Aucun test n'a encore \u00e9t\u00e9 ajout\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsSelectionH1": {
+  "originalValue": "Test name",
+  "value": "Nom du test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsSelectionH2": {
+  "originalValue": "Test language",
+  "value": "Langue de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsSelectionH3": {
+  "originalValue": "Norm 1",
+  "value": "Norme 1",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsSelectionH4": {
+  "originalValue": "Norm 2",
+  "value": "Norme 2",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsSelectionH5": {
+  "originalValue": "Norm 3",
+  "value": "Norme 3",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionTestsSelectionH6": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceGroupSessionUnArchive": {
+  "originalValue": "Unarchive this session",
+  "value": "D\u00e9archiver cette session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionUnArchive-Alllabel": {
+  "originalValue": "\n                            Unarchive this group session and all related person sessions\n                        ",
+  "value": "D\u00e9archiver cette session de groupe et toutes les sessions de personnes apparent\u00e9es",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionUnArchive-CloseButton": {
+  "originalValue": "Close",
+  "value": "fermer",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionUnArchive-OnlyThislabel": {
+  "originalValue": "\n                            Unarchive only this group sessions\n                        ",
+  "value": "D\u00e9archiver uniquement ces sessions de groupe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionUnArchive-Unstartedlabel": {
+  "originalValue": "\n                            Unarchive this group session and all related UNSTARTED person sessions\n                        ",
+  "value": "D\u00e9archiver cette session de groupe et toutes les sessions de personnes UNSTARTED connexes",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionUnArchive-buttonlabel": {
+  "originalValue": "Unarchive group sessions",
+  "value": "S\u00e9ances de groupe non archiv\u00e9es",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionUnArchiveLabel": {
+  "originalValue": "What do you want to unarchive?",
+  "value": "Qu'est-ce que tu veux d\u00e9archiver ?",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionWarningExistsLabel": {
+  "originalValue": "Please note : Some of the candidates you have selected are already known. The session will be added as usual, the password of the candidate will NOT be updated. ",
+  "value": "Veuillez noter que certains des candidats que vous avez s\u00e9lectionn\u00e9s sont d\u00e9j\u00e0 connus. La session sera ajout\u00e9e comme d'habitude, le mot de passe du candidat ne sera pas mis \u00e0 jour.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceGroupSessionsBusy": {
+  "originalValue": "Please note : Some candidates have already started the test.",
+  "value": "Veuillez noter que certains candidats ont d\u00e9j\u00e0 commenc\u00e9 le test.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteNewCandidateButton": {
+  "originalValue": "Start\n            inviting the candidate",
+  "value": "Commencer \u00e0 inviter le candidat",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteNewCandidateExplanation": {
+  "originalValue": "Invite a new candidate to take one or\n            more tests on the ITS. Fill in the e-mail address of the candidate below and press the\n            <b>Start inviting the candidate</b> link below. ",
+  "value": "Invitez un nouveau candidat \u00e0 prendre un ou plusieurs tests sur l'ITS. Remplissez l'adresse e-mail du candidat ci-dessous et appuyez sur le bouton <b>D\u00e9marrer en invitant le lien candidat</b> ci-dessous.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteNewCandidateHeading": {
+  "originalValue": "Invite\n            new candidate",
+  "value": "Inviter un nouveau candidat",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteNewCandidateUserName": {
+  "originalValue": "E-mail address",
+  "value": "Adresse E-mail",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteRRSessionsButton": {
+  "originalValue": "Show sessions ready for reporting",
+  "value": "Afficher les sessions pr\u00eates pour le reporting",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteRRSessionsHeader": {
+  "originalValue": "Report\n            ready sessions",
+  "value": "Sessions pr\u00eates pour le rapport",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteRRSessionsbody": {
+  "originalValue": "The sessions below have completed recently. Is\n            the session still in progress or not on the list below? Then click the link.",
+  "value": "Les sessions ci-dessous ont \u00e9t\u00e9 achev\u00e9es r\u00e9cemment. La session est-elle encore en cours ou pas sur la liste ci-dessous? Cliquez ensuite sur le lien.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteTCatalogBody": {
+  "originalValue": "If you would like to view the list of available\n            tests or read the test manual then select the test or click the link below.",
+  "value": "Si vous souhaitez consulter la liste des tests disponibles ou lire le manuel de test, s\u00e9lectionnez le test ou cliquez sur le lien ci-dessous.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteTCatalogHeader": {
+  "originalValue": "Test\n            catalog",
+  "value": "Catalogue de tests",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteTCatalogdropdownMenu": {
+  "originalValue": "\n                Select your test\n            ",
+  "value": "\n                S\u00e9lectionnez votre test\n            ",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteUserMngtBody": {
+  "originalValue": "The following users have logged in recently. Need a\n            new user or does user access need to be revoked? Click <b>control user access</b>.",
+  "value": "Les utilisateurs suivants se sont connect\u00e9s r\u00e9cemment. Besoin d'un nouvel utilisateur ou l'acc\u00e8s utilisateur doit-il \u00eatre r\u00e9voqu\u00e9? Cliquez sur <b>contr\u00f4ler l'acc\u00e8s utilisateur</b>.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteUserMngtButton": {
+  "originalValue": "Control user\n            access",
+  "value": "Contr\u00f4le de l'acc\u00e8s utilisateur",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceInviteUserMngtHeader": {
+  "originalValue": "User\n            management",
+  "value": "Gestion des utilisateurs",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-ActionsHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceScreenTemplate-GenericHeader": {
+  "originalValue": "Generic section",
+  "value": "Section g\u00e9n\u00e9rique",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-HTMLHeader": {
+  "originalValue": "HTML and scripting section",
+  "value": "SECTION HTML et scripting",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-PreviewHeader": {
+  "originalValue": "Preview section",
+  "value": "Section Aper\u00e7u",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-PreviewHeaderPnP": {
+  "originalValue": "PnP preview",
+  "value": "Aper\u00e7u PnP",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-PreviewHeaderTE": {
+  "originalValue": "Test Editor preview",
+  "value": "Aper\u00e7u de l'\u00e9diteur de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-PreviewHeaderTT": {
+  "originalValue": "Test Taking preview",
+  "value": "Aper\u00e7u de la prise de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-TemplateVarSelectHeader": {
+  "originalValue": "Select template variable",
+  "value": "S\u00e9lectionnez la variable de mod\u00e8le",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-VarHeader": {
+  "originalValue": "Template variable section",
+  "value": "Section variable de mod\u00e8le",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-copyButtonLabel": {
+  "originalValue": "Copy this report",
+  "value": "Copier ce rapport",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-deleteButtonLabel": {
+  "originalValue": " Delete this report definition",
+  "value": " Supprimer cette d\u00e9finition de rapport",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-description": {
+  "originalValue": "screen template description as shown in the test editor",
+  "value": "description du mod\u00e8le d'\u00e9cran telle qu'indiqu\u00e9e dans l'\u00e9diteur de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-descriptionHeader": {
+  "originalValue": "Description",
+  "value": "description",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-downloadButtonLabel": {
+  "originalValue": " Download report definition",
+  "value": " T\u00e9l\u00e9charger la d\u00e9finition du rapport",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-explanationHeader": {
+  "originalValue": "Explanation",
+  "value": "explication",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelGenerator": {
+  "originalValue": "Generator snippet (id, num_blocks, template_values)",
+  "value": "Extrait du g\u00e9n\u00e9rateur (id, num-blocks, template-values)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelGeneratorGetValue": {
+  "originalValue": "Snippet to get value (id, num_blocks)",
+  "value": "Extrait pour obtenir de la valeur (id, num-blocks)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelGeneratorHTML": {
+  "originalValue": "HTML template",
+  "value": "Mod\u00e8le HTML",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelGeneratorHTMLPnP": {
+  "originalValue": "HTML template for PnP input (if different from\n                    html template)",
+  "value": "mod\u00e8le HTML pour l'entr\u00e9e PnP (si diff\u00e9rent de\n                    mod\u00e8le html)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelGeneratorInitScript": {
+  "originalValue": "Initialisation snippet (id, num_blocks, test_mode, template_values)",
+  "value": "Extrait initialisation (id, num-blocks, mode test, template-values)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelGeneratorPnP": {
+  "originalValue": "Generator snippet PnP (id, num_blocks, template_values)",
+  "value": "Extrait de g\u00e9n\u00e9rateur PnP (id, num-blocks, template-values)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelGeneratorSetValue": {
+  "originalValue": "Snippet to set value (id, num_blocks, varvalue)",
+  "value": "Extrait pour d\u00e9finir la valeur (id, num-blocks, varvalue)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelGeneratorValidateScript": {
+  "originalValue": "Validation snippet (id, num_blocks, test_mode, template_values, runtime_values)",
+  "value": "Extrait de validation (id, num-blocks, mode test, template-values, runtime-values)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-labelIsAnsweredScript": {
+  "originalValue": "IsAnswered snippet (id, num_blocks, test_mode, template_values, runtime_values)",
+  "value": "IsAnswered extrait (id, num-blocks, mode test, template-values, runtime-values)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-remarksHeader": {
+  "originalValue": "Remarks",
+  "value": "Remarques",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-saveButtonLabel": {
+  "originalValue": "Save report definition",
+  "value": "Enregistrer la d\u00e9finition de rapport",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-uploadButtonLabel": {
+  "originalValue": " Upload report definition",
+  "value": " T\u00e9l\u00e9charger la d\u00e9finition de rapport",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vardefaultvalue": {
+  "originalValue": "screen template default value",
+  "value": "valeur par d\u00e9faut du mod\u00e8le d'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vardefaultvalueheader": {
+  "originalValue": "Default value",
+  "value": "Valeur par d\u00e9faut",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vardescription": {
+  "originalValue": "description of the purpose of the variable as shown in the test editor",
+  "value": "description de l'objet de la variable comme indiqu\u00e9 dans l'\u00e9diteur de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vardescriptionheader": {
+  "originalValue": "Description",
+  "value": "description",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-varname": {
+  "originalValue": "screen template variable name",
+  "value": "nom variable du mod\u00e8le d'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-varnameheader": {
+  "originalValue": "Var name",
+  "value": "Nom varo",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartranslatablelabel": {
+  "originalValue": "Translatable",
+  "value": "Traduisible",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartype": {
+  "originalValue": "Type of variable",
+  "value": "Type de variable",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartypeA": {
+  "originalValue": "Text (multiple lines)",
+  "value": "Texte (lignes multiples)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartypeB": {
+  "originalValue": "On/off switch",
+  "value": "Commutateur d'allumage/arr\u00eat",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartypeC": {
+  "originalValue": "Color picker",
+  "value": "Cueilleur de couleur",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartypeE": {
+  "originalValue": "Explanation",
+  "value": "explication",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartypeH": {
+  "originalValue": "HTML Text (multiple lines)",
+  "value": "Texte HTML (lignes multiples)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartypeL": {
+  "originalValue": "List of choices",
+  "value": "Liste des choix",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartypeP": {
+  "originalValue": "Placeholder",
+  "value": "Espace r\u00e9serv\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplate-vartypeT": {
+  "originalValue": "Text",
+  "value": "texte",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplateEditHeaderH4": {
+  "originalValue": "Edit and create test screen templates",
+  "value": "Modifier et cr\u00e9er des mod\u00e8les d'\u00e9cran de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplateSelectHeader": {
+  "originalValue": "Select a screen template or add a new one",
+  "value": "S\u00e9lectionnez un mod\u00e8le d'\u00e9cran ou ajoutez un nouveau mod\u00e8le d'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplateSelectHeaderEdit": {
+  "originalValue": "Test Screen Template editor",
+  "value": "Test Screen Template \u00e9diteur",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplateSelectList": {
+  "originalValue": "\n            <li id=\"AdminInterfaceScreenTemplateSelectListLoading\"> list is loading ...</li>\n        ",
+  "value": "\n            <li id=\"AdminInterfaceScreenTemplateSelectListLoading\">liste est le chargement ...</li>\n        ",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenTemplateSelectListLoading": {
+  "originalValue": " list is loading ...",
+  "value": "liste est le chargement ...",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceScreenVarSelectListLoading": {
+  "originalValue": "list is loading ...",
+  "value": "liste est le chargement ...",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionEditAccordionLabel": {
+  "originalValue": "Session validity",
+  "value": "Validit\u00e9 de la session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionEditHeader": {
+  "originalValue": "Create new candidate session",
+  "value": "Cr\u00e9er une nouvelle session de candidats",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionEditInformationLabel": {
+  "originalValue": "Information about the candidate",
+  "value": "Informations sur le candidat",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionEditMailMeLabel": {
+  "originalValue": "Mail me when this session completes at",
+  "value": "Envoyez-moi un message lorsque cette session se termine \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionEditNotificationLabel": {
+  "originalValue": "Session notification settings",
+  "value": "Param\u00e8tres de notification de session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionEditRemarksLabel": {
+  "originalValue": "Remarks",
+  "value": "Remarques",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateBirthDateLabel": {
+  "originalValue": "Birthdate",
+  "value": "date",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateFirstNameLabel": {
+  "originalValue": "First name",
+  "value": "pr\u00e9nom",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateFor": {
+  "originalValue": "Enter the e-mail address or login of the candidate",
+  "value": "Entrez l'adresse e-mail ou la connexion du candidat",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateForLabel": {
+  "originalValue": "Candidate\n                e-mail address or login",
+  "value": "candidat\n                adresse e-mail ou connexion",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateInitialsLabel": {
+  "originalValue": "Initials",
+  "value": "Initiales",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateLastNameLabel": {
+  "originalValue": "Last name",
+  "value": "Nom de famille",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidatePasswordLabel": {
+  "originalValue": "Please enter a password.",
+  "value": "S'il vous pla\u00eet entrer un mot de passe.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateSexFemaleLabel": {
+  "originalValue": "Female",
+  "value": "f\u00e9minin",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateSexLabel": {
+  "originalValue": "Sex",
+  "value": "Sexe",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateSexMaleLabel": {
+  "originalValue": "Male",
+  "value": "m\u00e2le",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionCandidateSexUnknownLabel": {
+  "originalValue": "Unknown or gender neutral",
+  "value": "Inconnu ou non sexiste",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionDeleteButtonLabel": {
+  "originalValue": "Delete session",
+  "value": "Supprimer la session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionDescriptionFor": {
+  "originalValue": "Enter a session description",
+  "value": "Entrez une description de session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionDescriptionLabel": {
+  "originalValue": "Session\n                description",
+  "value": "session\n                description",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionDescriptionTT": {
+  "originalValue": "Please enter a session description.",
+  "value": "Veuillez entrer une description de session.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionEndDateEnforcedLabel": {
+  "originalValue": "Stop the session when still in progress at this date and time",
+  "value": "Arr\u00eater la session lorsqu'il est encore en cours \u00e0 cette date et \u00e0 cette heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionEndDateLabel": {
+  "originalValue": "Session cannot start <b>after</b> this date &amp; time",
+  "value": "La session ne peut pas commencer <b>apr\u00e8s</b> cette date et l'heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionInviteButtonLabel": {
+  "originalValue": "Invite candidate by e-mail",
+  "value": "Inviter le candidat par e-mail",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionNewButtonLabel": {
+  "originalValue": "Add another session",
+  "value": "Ajouter une autre session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionSaveButtonLabel": {
+  "originalValue": "Save session",
+  "value": "Enregistrer la session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionStartDateLabel": {
+  "originalValue": "Session cannot start <b>before</b> this date &amp; time",
+  "value": "La session ne peut pas commencer <b>avant</b> cette date et l'heure",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionStartNowButtonLabel": {
+  "originalValue": "Set password and start session now",
+  "value": "D\u00e9finir le mot de passe et d\u00e9marrer la session d\u00e8s maintenant",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsIncludeOtherLanguagesLabel": {
+  "originalValue": "Include tests in other languages",
+  "value": "Inclure des tests dans d'autres langues",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsInputListLabel": {
+  "originalValue": "Tests in this session",
+  "value": "Tests dans cette session",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsSelectionC1": {
+  "originalValue": "No tests added yet",
+  "value": "Aucun test n'a encore \u00e9t\u00e9 ajout\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsSelectionH1": {
+  "originalValue": "Test name",
+  "value": "Nom du test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsSelectionH2": {
+  "originalValue": "Test language",
+  "value": "Langue de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsSelectionH3": {
+  "originalValue": "Norm 1",
+  "value": "Norme 1",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsSelectionH4": {
+  "originalValue": "Norm 2",
+  "value": "Norme 2",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsSelectionH5": {
+  "originalValue": "Norm 3",
+  "value": "Norme 3",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSessionNewSessionTestsSelectionH6": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceSessionNewWarningExistsLabel": {
+  "originalValue": "Please note : The candidate you have selected is already known. The session will be added as usual, the password and other data of the candidate will be updated. ",
+  "value": "Veuillez noter que le candidat que vous avez s\u00e9lectionn\u00e9 est d\u00e9j\u00e0 connu. La session sera ajout\u00e9e comme d'habitude, le mot de passe et d'autres donn\u00e9es du candidat seront mis \u00e0 jour.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSettingsBody": {
+  "originalValue": "Control your personal or your companies preferences by\n            choosing what you want to do from the list below. Or open the system menu for more\n            options.",
+  "value": "Contr\u00f4lez vos pr\u00e9f\u00e9rences personnelles ou celles de vos entreprises en choisissant ce que vous voulez faire dans la liste ci-dessous. Ou ouvrez le menu syst\u00e8me pour plus d'options.",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceSettingsHeader": {
+  "originalValue": "Your preferences",
+  "value": "Vos pr\u00e9f\u00e9rences",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor-AllHeader": {
+  "originalValue": "Translate all screens",
+  "value": "D\u00e9finition de tous les \u00e9crans",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor-LanguageSelectLabel": {
+  "originalValue": "Test language",
+  "value": "Langue de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor-SourceLanguageSelectLabel": {
+  "originalValue": "Source language",
+  "value": "Langue source",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor-TargetLanguageSelectLabel": {
+  "originalValue": "Target language",
+  "value": "Langue cible",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorActionHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceTestTemplateEditorCatalogMediaHeader": {
+  "originalValue": "Catalog media",
+  "value": "M\u00e9dias de catalogue",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorHeaderH4": {
+  "originalValue": "Edit and create test definitions",
+  "value": "Modifier et cr\u00e9er des d\u00e9finitions de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorMedia_AvailableCatalogCol": {
+  "originalValue": "Available catalog files",
+  "value": "Fichiers de catalogue disponibles",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorMedia_AvailableMediaCol": {
+  "originalValue": "Available media files",
+  "value": "Fichiers multim\u00e9dias disponibles",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorMedia_CatFileLinkCol": {
+  "originalValue": "File link",
+  "value": "Lien de fichier",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorMedia_CatFileNameCol": {
+  "originalValue": "File name",
+  "value": "nom",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorMedia_FileLink": {
+  "originalValue": "File link",
+  "value": "Lien de fichier",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorMedia_FileName": {
+  "originalValue": "File name",
+  "value": "nom",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormActiveHeader": {
+  "originalValue": "Norm can be used",
+  "value": "La norme peut \u00eatre utilis\u00e9e",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormDefaultOrderLabel": {
+  "originalValue": "Default norm order",
+  "value": "Ordre de la norme par d\u00e9faut",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormExplanationHeader": {
+  "originalValue": "Norm explanation",
+  "value": "Explication normative",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormHeader": {
+  "originalValue": "Select norm",
+  "value": "S\u00e9lectionnez la norme",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormNameHeader": {
+  "originalValue": "Norm description",
+  "value": "Description de la norme",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormPercentilesHeader": {
+  "originalValue": "Percentile values present",
+  "value": "Valeurs pour centiles pr\u00e9sentes",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormRemarksHeader": {
+  "originalValue": "Remarks (only shown here)",
+  "value": "Remarques (seulement montr\u00e9es ici)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormType-D": {
+  "originalValue": "Decile (1-10)",
+  "value": "D\u00e9cile (1-10)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormType-O": {
+  "originalValue": "Other",
+  "value": "autre",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormType-P": {
+  "originalValue": "Percentile (1-100)",
+  "value": "Pourcentage (1-100)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormType-S": {
+  "originalValue": "Stanine (1-9)",
+  "value": "Stanine (1-9)",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceTestTemplateEditorNormType-T": {
+  "originalValue": "Textual",
+  "value": "textuel",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormType-V": {
+  "originalValue": "Vigintile (1-20)",
+  "value": "Vigintile (1-20)",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceTestTemplateEditorNormTypeHeader": {
+  "originalValue": "Norm type",
+  "value": "Type de norme",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNormVarNameHeader": {
+  "originalValue": "Norm variable name",
+  "value": "Nom variable normative",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNorm_PercentileHeader1_0": {
+  "originalValue": "Percentile 1",
+  "value": "Pourcentage 1",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNorm_PercentileHeader2_0": {
+  "originalValue": "Percentile 2",
+  "value": "Pourcentage 2",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNorm_PercentileHeader3_0": {
+  "originalValue": "Percentile 3",
+  "value": "Pourcentage 3",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNorm_RawHeader_0": {
+  "originalValue": "Score",
+  "value": "marquer",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorNorm_ScaleHeader_0": {
+  "originalValue": "Scale",
+  "value": "\u00e9chelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleActiveHeader": {
+  "originalValue": "Show scale as test result",
+  "value": "Afficher l'\u00e9chelle comme r\u00e9sultat de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleDefaultHeader": {
+  "originalValue": "Default value",
+  "value": "Valeur par d\u00e9faut",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleExplanationHeader": {
+  "originalValue": "Scale explanation",
+  "value": "Explication d'\u00e9chelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleHeader": {
+  "originalValue": "Select scale",
+  "value": "S\u00e9lectionnez l'\u00e9chelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleMaxHeader": {
+  "originalValue": "Maximum value",
+  "value": "Valeur maximale",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleMinHeader": {
+  "originalValue": "Minimum value",
+  "value": "Valeur minimale",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleNameHeader": {
+  "originalValue": "Scale description",
+  "value": "Description de l'\u00e9chelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScalePrecisionHeader": {
+  "originalValue": "Scale precision",
+  "value": "Pr\u00e9cision d'\u00e9chelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleRemarksHeader": {
+  "originalValue": "Remarks (only shown here)",
+  "value": "Remarques (seulement montr\u00e9es ici)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleType-N": {
+  "originalValue": "Numeric",
+  "value": "Num\u00e9rique",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleType-T": {
+  "originalValue": "Textual",
+  "value": "textuel",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleTypeHeader": {
+  "originalValue": "Scale type",
+  "value": "Type d'\u00e9chelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScaleVarNameHeader": {
+  "originalValue": "Scale variable name",
+  "value": "Nom variable \u00e0 l'\u00e9chelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScreenContentsHeaderText": {
+  "originalValue": "Screen contents",
+  "value": "Contenu de l'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScreenDynamics": {
+  "originalValue": "Screen\n                    dynamics",
+  "value": "\u00e9cran\n                    dynamique",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScreenDynamics_source": {
+  "originalValue": "Value",
+  "value": "valeur",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScreenDynamics_sourcecomponent": {
+  "originalValue": "Screen\n                                component (source)\n                            ",
+  "value": "\u00e9cran\n                                composant (source)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScreenDynamics_targetcomponent": {
+  "originalValue": "Screen\n                                component (target)\n                            ",
+  "value": "\u00e9cran\n                                composant (cible)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScreenDynamics_targetvisible": {
+  "originalValue": "Visible\n                            ",
+  "value": "visible",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScreenHeaderText": {
+  "originalValue": "Screen list",
+  "value": "Liste d'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorScreenVarText": {
+  "originalValue": "Screen item settings",
+  "value": "Param\u00e8tres d'\u00e9l\u00e9ment d'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorSelectHeader": {
+  "originalValue": "Select a test definition or add a new one",
+  "value": "S\u00e9lectionnez une d\u00e9finition de test ou ajoutez-en une nouvelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorSelectHeaderEdit": {
+  "originalValue": "Edit test definition",
+  "value": "Modifier la d\u00e9finition du test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorSelectHeaderEditRow": {
+  "originalValue": "Test definition\n        section",
+  "value": "D\u00e9finition du test\n        section",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorSelectListLoading": {
+  "originalValue": " list is loading ...",
+  "value": "liste est le chargement ...",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorSelectSelectList": {
+  "originalValue": "\n            <li id=\"AdminInterfaceTestTemplateEditorSelectListLoading\"> list is loading ...</li>\n        ",
+  "value": "\n            <li id=\"AdminInterfaceTestTemplateEditorSelectListLoading\">liste est le chargement ...</li>\n        ",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabNormColumnsHeader": {
+  "originalValue": "Norm columns",
+  "value": "Colonnes Norm",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabNormComplexScoringHeader": {
+  "originalValue": "Complex norming\n                    script",
+  "value": "Norme complexe\n                    sc\u00e9nario",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabNormsListHeader": {
+  "originalValue": "Norms",
+  "value": "Normes",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScalesComplexScoringHeader": {
+  "originalValue": "Complex scoring\n                    script",
+  "value": "Notation complexe\n                    sc\u00e9nario",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScalesListHeader": {
+  "originalValue": "Scales",
+  "value": "balance",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScalesScoreMatrixHeader": {
+  "originalValue": "Scoring matrix",
+  "value": "Matrice de notation",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScalesScoreMatrixHeaderA": {
+  "originalValue": "Answer",
+  "value": "r\u00e9ponse",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScalesScoreMatrixHeaderQ": {
+  "originalValue": "Question",
+  "value": "question",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScalesScoreMatrixHeaderScale": {
+  "originalValue": "Scale",
+  "value": "\u00e9chelle",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScalesScoreMatrixHeaderScore": {
+  "originalValue": "Score",
+  "value": "marquer",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScreenPostScriptHeader": {
+  "originalValue": "Screen post script",
+  "value": "Sc\u00e9nario de poste d'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTabScreenPreScriptHeader": {
+  "originalValue": "Screen pre script",
+  "value": "Pr\u00e9-script \u00e0 l'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestActiveLabel": {
+  "originalValue": "Test can be\n                used",
+  "value": "Le test peut \u00eatre\n                d'occasion",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapHasAdditionalFilesLabel": {
+  "originalValue": "Test uses additional files like images",
+  "value": "Test utilise des fichiers suppl\u00e9mentaires comme des images",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapHasCatalogLabel": {
+  "originalValue": "Test has catalog information",
+  "value": "Test a des informations de catalogue",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapHasMultipleScreensLabel": {
+  "originalValue": "Test has multiple screens",
+  "value": "Test a plusieurs \u00e9crans",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapHasNormsLabel": {
+  "originalValue": "Test has norms",
+  "value": "Le test a des normes",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapHasScoringLabel": {
+  "originalValue": "Test has scoring",
+  "value": "Test a la notation",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapHasScreenDynamicsLabel": {
+  "originalValue": "Test has screen dynamics",
+  "value": "Test a la dynamique de l'\u00e9cran",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapProtectTestScreenLabel": {
+  "originalValue": "Remove the test scoring &amp; norms during test taking",
+  "value": "Supprimer la notation des tests et les normes pendant la prise de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapShowTestClosureScreenLabel": {
+  "originalValue": "Show the test closure screen after the test",
+  "value": "Afficher l'\u00e9cran de fermeture du test apr\u00e8s le test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCapabilities": {
+  "originalValue": "Test capabilities",
+  "value": "Capacit\u00e9s de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCatalogExplanationLabel": {
+  "originalValue": "Catalog information",
+  "value": "Informations sur le catalogue",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestCopyrightsLabel": {
+  "originalValue": "Copyrights",
+  "value": "Copyrights",
+  "valueAsOriginal": "Y"
+ },
+ "AdminInterfaceTestTemplateEditorTestCostsLabel": {
+  "originalValue": "Test costs (in credit units)",
+  "value": "Co\u00fbts des tests (en unit\u00e9s de cr\u00e9dit)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestDescriptionLabel": {
+  "originalValue": "Description",
+  "value": "description",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestExplanationLabel": {
+  "originalValue": "Explanation",
+  "value": "explication",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestMediaHeader": {
+  "originalValue": "Test media",
+  "value": "Test des m\u00e9dias",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestNameLabel": {
+  "originalValue": "Test name",
+  "value": "Nom du test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTestRemarksLabel": {
+  "originalValue": "Remarks (only shown\n                here)",
+  "value": "Remarques (seulement indiqu\u00e9es\n                ici)",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTranslateCloseButton": {
+  "originalValue": "Close",
+  "value": "fermer",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTranslateLabel": {
+  "originalValue": "Translate",
+  "value": "Traduire",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditorTranslateTranslateNowButton": {
+  "originalValue": "Start translation",
+  "value": "D\u00e9marrer la traduction",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor_TabCatalog": {
+  "originalValue": "Catalog information",
+  "value": "Informations sur le catalogue",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor_TabMedia": {
+  "originalValue": "Media",
+  "value": "m\u00e9dias",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor_TabNorms": {
+  "originalValue": "Norms",
+  "value": "Normes",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor_TabScoring": {
+  "originalValue": "Scoring",
+  "value": "inscription",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor_TabScreens": {
+  "originalValue": "Contents",
+  "value": "contenu",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceTestTemplateEditor_TabTestInformation": {
+  "originalValue": "Test information",
+  "value": "Informations de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceViewTestCatalogDropdownButton": {
+  "originalValue": "\n        Select your test\n    ",
+  "value": "S\u00e9lectionnez votre test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceViewTestCatalogHeader": {
+  "originalValue": "View test catalog information",
+  "value": "Afficher les informations du catalogue de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceViewTestCatalogTestCostsLabel": {
+  "originalValue": "Costs",
+  "value": "d\u00e9pens",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceViewTestCatalogTestDescriptionLabel": {
+  "originalValue": "Description",
+  "value": "description",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceViewTestCatalogTestExplanationLabel": {
+  "originalValue": "Explanation",
+  "value": "explication",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceViewTestCatalogTestInfoHeader": {
+  "originalValue": "Test information",
+  "value": "Informations de test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceViewTestCatalogTestNameLabel": {
+  "originalValue": "Test name",
+  "value": "Nom du test",
+  "valueAsOriginal": "N"
+ },
+ "AdminInterfaceViewTestCatalogTestSelectHeader": {
+  "originalValue": "Available tests",
+  "value": "Tests disponibles",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorButtonBar": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "BatteryEditorDeleteButtonLabel": {
+  "originalValue": "Delete battery",
+  "value": "Supprimer la batterie",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorDescriptionFor": {
+  "originalValue": "Enter a description",
+  "value": "Entrez une description",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorDescriptionLabel": {
+  "originalValue": "Battery\n                description",
+  "value": "batterie\n                description",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorDescriptionTT": {
+  "originalValue": "Please enter a description.",
+  "value": "S'il vous pla\u00eet entrer une description.",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorHeader": {
+  "originalValue": "Edit battery",
+  "value": "Modifier la batterie",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorRemarksLabel": {
+  "originalValue": "Remarks",
+  "value": "Remarques",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorSaveButtonLabel": {
+  "originalValue": "Save battery",
+  "value": "Enregistrer la batterie",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestActiveLabel": {
+  "originalValue": "Battery can be used",
+  "value": "La batterie peut \u00eatre utilis\u00e9e",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsIncludeOtherLanguagesLabel": {
+  "originalValue": "Include tests in other languages",
+  "value": "Inclure des tests dans d'autres langues",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsInputListLabel": {
+  "originalValue": "Tests in this battery",
+  "value": "Tests dans cette batterie",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsSelectionC1": {
+  "originalValue": "No tests added yet",
+  "value": "Aucun test n'a encore \u00e9t\u00e9 ajout\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsSelectionH1": {
+  "originalValue": "Test name",
+  "value": "Nom du test",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsSelectionH2": {
+  "originalValue": "Test language",
+  "value": "Langue de test",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsSelectionH3": {
+  "originalValue": "Norm 1",
+  "value": "Norme 1",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsSelectionH4": {
+  "originalValue": "Norm 2",
+  "value": "Norme 2",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsSelectionH5": {
+  "originalValue": "Norm 3",
+  "value": "Norme 3",
+  "valueAsOriginal": "N"
+ },
+ "BatteryEditorTestsSelectionH6": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "BatteryListerInterfaceEditSessionEditHeader": {
+  "originalValue": "Overview of available batteries",
+  "value": "Aper\u00e7u des batteries disponibles",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorEditAPIKeyHeader": {
+  "originalValue": "External API key",
+  "value": "Cl\u00e9 API externe",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorEditAccordionLabel": {
+  "originalValue": "External API key (DO NOT SHARE OR SHOW TO ANYONE!)",
+  "value": "Cl\u00e9 API externe (NE PAS PARTAGER OU SHOW \u00c0 N'IMPORTE qui!)",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorEditActionHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "ConsultantEditorEditButtonBar_GenerateAPIKeyLabel": {
+  "originalValue": "Generate (new) API key",
+  "value": "G\u00e9n\u00e9rer (nouveau) aPI cl\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorEditButtonBar_ResetPasswordButtonLabel": {
+  "originalValue": "Reset and mail password",
+  "value": "R\u00e9initialiser et mot de passe de messagerie",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorEditButtonBar_SaveButtonLabel": {
+  "originalValue": "Save consultant",
+  "value": "Save consultant",
+  "valueAsOriginal": "Y"
+ },
+ "ConsultantEditorEditButtonBar_ShowSessionsButtonLabel": {
+  "originalValue": "Show consultant sessions",
+  "value": "Afficher les sessions de consultants",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorEditRightsHeader": {
+  "originalValue": "User rights",
+  "value": "Droits d'utilisateur",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorEditRightsLimitations": {
+  "originalValue": "User limitations",
+  "value": "Limitations de l'utilisateur",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceEMailLabel": {
+  "originalValue": "E-mail address / login",
+  "value": "Adresse E-mail/login",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceExternalAPIKeyLabel": {
+  "originalValue": "External API Key",
+  "value": "Cl\u00e9 API externe",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceHeader": {
+  "originalValue": "Edit consultant",
+  "value": "Modifier le consultant",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceInformationAddressLabel": {
+  "originalValue": "Information address",
+  "value": "Adresse d'information",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceInvoiceAddressLabel": {
+  "originalValue": "Invoicing address",
+  "value": "Adresse de facturation",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceIsDataResearcherHeader": {
+  "originalValue": "Test researcher",
+  "value": "Chercheur d'essai",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceIsReportAuthorHeader": {
+  "originalValue": "Report author",
+  "value": "Auteur du rapport",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceIsTestAuthorHeader": {
+  "originalValue": "Test author",
+  "value": "Auteur de test",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceMailAddressLabel": {
+  "originalValue": "Mail address",
+  "value": "Adresse postale",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceMasterUserHeader": {
+  "originalValue": "Master user",
+  "value": "Utilisateur ma\u00eetre",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceMayOrderCreditsHeader": {
+  "originalValue": "May order credits",
+  "value": "Peut commander des cr\u00e9dits",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceMayViewPasswordsHeader": {
+  "originalValue": "May view candidate passwords",
+  "value": "Afficher peut-\u00eatre les mots de passe des candidats",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceMayWorkWithBatteriesOnlyHeader": {
+  "originalValue": "May work with batteries only",
+  "value": "Peut fonctionner avec des batteries seulement",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceMayWorkWithOwnObjectsOnlyHeader": {
+  "originalValue": "May work with own objects only",
+  "value": "Peut fonctionner avec des objets propres uniquement",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceNameLabel": {
+  "originalValue": "Name",
+  "value": "Nom",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceOrganisationSupervisorHeader": {
+  "originalValue": "Organisation supervisor",
+  "value": "Superviseur de l'Organisation",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceRemarksLabel": {
+  "originalValue": "Remarks",
+  "value": "Remarques",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceTestScreenTemplateAuthorHeader": {
+  "originalValue": "Test screen template author",
+  "value": "Auteur de mod\u00e8le d'\u00e9cran de test",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantEditorInterfaceTranslatorHeader": {
+  "originalValue": "Translator",
+  "value": "Translator",
+  "valueAsOriginal": "Y"
+ },
+ "ConsultantEditorInterfaceVisitingAddressLabel": {
+  "originalValue": "Address",
+  "value": "Adresse",
+  "valueAsOriginal": "N"
+ },
+ "ConsultantListerInterfaceEditSessionEditHeader": {
+  "originalValue": "Edit Consultants",
+  "value": "Modifier les consultants",
+  "valueAsOriginal": "N"
+ },
+ "CreditsOrderByMailAmountLabel": {
+  "originalValue": "Amount of credit units to order x 1.000 units",
+  "value": "Montant des unit\u00e9s de cr\u00e9dit \u00e0 commander x 1.000 unit\u00e9s",
+  "valueAsOriginal": "N"
+ },
+ "CreditsOrderByMailButtonLabel": {
+  "originalValue": "Send mail now",
+  "value": "Envoyer du courrier maintenant",
+  "valueAsOriginal": "N"
+ },
+ "CreditsOrderByMailInterfaceEditHeader": {
+  "originalValue": "Order new credit units by e-mail",
+  "value": "Commandez de nouvelles unit\u00e9s de cr\u00e9dit par e-mail",
+  "valueAsOriginal": "N"
+ },
+ "CreditsOrderByMailMailBodyLabel": {
+  "originalValue": "Additional notes for this order",
+  "value": "Notes suppl\u00e9mentaires pour cette commande",
+  "valueAsOriginal": "N"
+ },
+ "CreditsOrderByMailMailCc": {
+  "originalValue": "Enter a mail address to send a copy of this mail to",
+  "value": "Entrez une adresse mail pour envoyer une copie de ce courrier \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "CreditsOrderByMailMailCcLabel": {
+  "originalValue": "Send a copy of this mail to",
+  "value": "Envoyer une copie de ce courrier \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "CreditsOrderByMailMailToLabel": {
+  "originalValue": "Send mail to",
+  "value": "Envoyer du courrier \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "CreditsUsedListerInterfaceEditSessionEditHeader": {
+  "originalValue": "View credit usage",
+  "value": "Afficher l'utilisation du cr\u00e9dit",
+  "valueAsOriginal": "N"
+ },
+ "CreditsUsedPortlet.GraphHeader": {
+  "originalValue": "Credit usage (ticks)",
+  "value": "Utilisation du cr\u00e9dit (Ticks)",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-CompanyCopyright-lbl": {
+  "originalValue": "Company copyright text",
+  "value": "Texte de copyright de la soci\u00e9t\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-CompanyCopyright-val": {
+  "originalValue": "Company copyright text ",
+  "value": "Texte de copyright de la soci\u00e9t\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-CompanyLogo-lbl": {
+  "originalValue": "Company logo URL",
+  "value": "UrL logo de l'entreprise",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-CompanyLogo-val": {
+  "originalValue": "Company logo URL ",
+  "value": "UrL logo de l'entreprise",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-CompanyName-lbl": {
+  "originalValue": "Company name",
+  "value": "Nom de l'entreprise",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-CompanyName-val": {
+  "originalValue": "Company name",
+  "value": "Nom de l'entreprise",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-ITSLimitations": {
+  "originalValue": "ITS consultant limitation settings",
+  "value": "Param\u00e8tres de limitation des consultants EN SI",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-ITSPreferences": {
+  "originalValue": "Company preferences (only for dedicated server customers) ",
+  "value": "Pr\u00e9f\u00e9rences de l'entreprise (seulement pour les clients serveurs d\u00e9di\u00e9s)",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-MailServer": {
+  "originalValue": "Mail server settings",
+  "value": "Param\u00e8tres du serveur de messagerie",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-MaxNumberOfConsulants-lbl": {
+  "originalValue": "Max number of consultants",
+  "value": "Nombre maximum de consultants",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-MaxNumberOfConsulants-val": {
+  "originalValue": "Maximum number of consultant accounts per customer (enter a number or leave empty for unlimited)",
+  "value": "Nombre maximum de comptes-conseil par client (entrez un num\u00e9ro ou laissez vide pour un montant illimit\u00e9)",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPPassword-lbl": {
+  "originalValue": "SMTP Password",
+  "value": "Mot de passe SMTP",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPPassword-val": {
+  "originalValue": "Enter the SMTP user password to login to the SMTP server",
+  "value": "Entrez le mot de passe utilisateur SMTP pour vous connecter au serveur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPPort-lbl": {
+  "originalValue": "SMTP Port",
+  "value": "Port SMTP",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPPort-val": {
+  "originalValue": "Enter the SMTP Port name",
+  "value": "Entrez le nom SMTP Port",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPSender-lbl": {
+  "originalValue": "SMTP sender",
+  "value": "Exp\u00e9diteur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPSender-val": {
+  "originalValue": "Enter a mail address as the default senders address",
+  "value": "Entrez une adresse mail comme l'adresse des exp\u00e9diteurs par d\u00e9faut",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPServer-lbl": {
+  "originalValue": "SMTP Server",
+  "value": "Serveur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPServer-val": {
+  "originalValue": "Enter the SMTP server name",
+  "value": "Entrez le nom de serveur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPUseTLS-lbl": {
+  "originalValue": "SMTP UseTLS",
+  "value": "Utilisation SMTPTLS",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPUseTLS-val": {
+  "originalValue": "Enter the SMTP UseTLS flag value (T or F)",
+  "value": "Entrez la valeur du drapeau SMTP UseTLS (T ou F)",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPUser-lbl": {
+  "originalValue": "SMTP User",
+  "value": "Utilisateur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsDiv-SMTPUser-val": {
+  "originalValue": "Enter the SMTP User name to login to the SMTP server",
+  "value": "Entrez le nom d'utilisateur SMTP pour vous connecter au serveur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "CustomerSettingsInterfaceEditHeader": {
+  "originalValue": "Edit customer settings",
+  "value": "Modifier les param\u00e8tres du client",
+  "valueAsOriginal": "N"
+ },
+ "ForgotWindowBackButton": {
+  "originalValue": "\n                    Cancel\n                ",
+  "value": "\n                    Annuler\n                ",
+  "valueAsOriginal": "N"
+ },
+ "ForgotWindowInstruction": {
+  "originalValue": "Please enter your email address below and we will send you a link to reset your password.",
+  "value": "S'il vous pla\u00eet entrer votre adresse e-mail ci-dessous et nous vous enverrons un lien pour r\u00e9initialiser votre mot de passe.",
+  "valueAsOriginal": "N"
+ },
+ "ForgotWindowInstructionReset": {
+  "originalValue": "Please enter your email address to reset the password for your account.",
+  "value": "Veuillez saisir votre adresse e-mail pour r\u00e9initialer le mot de passe de votre compte.",
+  "valueAsOriginal": "N"
+ },
+ "ForgotWindowResetButton": {
+  "originalValue": "\n                    Send password reset mail\n                ",
+  "value": "\n                    Envoyer le courrier de r\u00e9initialisation de mot de passe\n                ",
+  "valueAsOriginal": "N"
+ },
+ "GrantCreditsEditorInterfaceCreditsToGrantLabel": {
+  "originalValue": "Credits to grant",
+  "value": "Cr\u00e9dits \u00e0 accorder",
+  "valueAsOriginal": "N"
+ },
+ "GrantCreditsEditorInterfaceRemarksLabel": {
+  "originalValue": "Remarks",
+  "value": "Remarques",
+  "valueAsOriginal": "N"
+ },
+ "GrantCreditsInterfaceCreditActionsHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "GrantCreditsInterfaceCreditHistoryHeader": {
+  "originalValue": "Credit grant history",
+  "value": "Historique des subventions de cr\u00e9dit",
+  "valueAsOriginal": "N"
+ },
+ "GrantCreditsInterfaceCreditInfoHeader": {
+  "originalValue": "Credits to grant",
+  "value": "Cr\u00e9dits \u00e0 accorder",
+  "valueAsOriginal": "N"
+ },
+ "GrantCreditsInterfaceEditHeader": {
+  "originalValue": "Grant credits to ",
+  "value": "Accorder des cr\u00e9dits \u00e0 ",
+  "valueAsOriginal": "N"
+ },
+ "GrantCreditsInterfaceEditHeaderCompany": {
+  "originalValue": "ITRHelpdesk",
+  "value": "ITRHelpdesk (en)",
+  "valueAsOriginal": "N"
+ },
+ "GrantCreditsInterfaceSaveLabel": {
+  "originalValue": "Grant credits now",
+  "value": "Cr\u00e9dits de subvention maintenant",
+  "valueAsOriginal": "N"
+ },
+ "GroupSessionListerInterfaceEditSessionEditHeader": {
+  "originalValue": "Session overview for group sessions that are",
+  "value": "Vue d'ensemble de la session pour les sessions de groupe qui sont",
+  "valueAsOriginal": "N"
+ },
+ "ITSBattery.js.AfterBattery": {
+  "originalValue": "/* please see manual for instructions before using battery scripting */",
+  "value": "/S'il vous pla\u00eet voir le manuel pour les instructions avant d'utiliser le script de la batterie /",
+  "valueAsOriginal": "N"
+ },
+ "ITSBattery.js.BeforeBattery": {
+  "originalValue": "/* please see manual for instructions before using battery scripting */",
+  "value": "/S'il vous pla\u00eet voir le manuel pour les instructions avant d'utiliser le script de la batterie /",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.Costs": {
+  "originalValue": "Costs",
+  "value": "Co\u00fbts",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.Description": {
+  "originalValue": "Description ",
+  "value": "Description ",
+  "valueAsOriginal": "Y"
+ },
+ "ITSTest.Language": {
+  "originalValue": "Language",
+  "value": "Langue",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.js.AfterNormingScript": {
+  "originalValue": "/* please see manual for instructions before using complex scripting */",
+  "value": "/* Veuillez consulter le manuel d'instructions avant d'utiliser des scripts complexes */",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.js.AfterScript": {
+  "originalValue": "/* please see manual for instructions before using complex scripting */",
+  "value": "/* Veuillez consulter le manuel d'instructions avant d'utiliser des scripts complexes */",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.js.BeforeNormingScript": {
+  "originalValue": "/* please see manual for instructions before using complex scripting */",
+  "value": "/* Veuillez consulter le manuel d'instructions avant d'utiliser des scripts complexes */",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.js.BeforeScript": {
+  "originalValue": "/* please see manual for instructions before using complex scripting */",
+  "value": "/* Veuillez consulter le manuel d'instructions avant d'utiliser des scripts complexes */",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.js.Per360": {
+  "originalValue": "/* please see manual for instructions before using complex scripting */",
+  "value": "/* Veuillez consulter le manuel d'instructions avant d'utiliser des scripts complexes */",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.js.Post360": {
+  "originalValue": "/* please see manual for instructions before using complex scripting */",
+  "value": "/* Veuillez consulter le manuel d'instructions avant d'utiliser des scripts complexes */",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.js.Pre360": {
+  "originalValue": "/* please see manual for instructions before using complex scripting */",
+  "value": "/* Veuillez consulter le manuel d'instructions avant d'utiliser des scripts complexes */",
+  "valueAsOriginal": "N"
+ },
+ "ITSTest.js.ScaleScoreScript": {
+  "originalValue": "/* please see manual for instructions before using complex scripting */",
+  "value": "/* Veuillez consulter le manuel d'instructions avant d'utiliser des scripts complexes */",
+  "valueAsOriginal": "N"
+ },
+ "ITSTranslate.de": {
+  "originalValue": "German",
+  "value": "Allemand",
+  "valueAsOriginal": "N"
+ },
+ "ITSTranslate.en": {
+  "originalValue": "English",
+  "value": "Anglais",
+  "valueAsOriginal": "N"
+ },
+ "ITSTranslate.es": {
+  "originalValue": "Spanish",
+  "value": "Espagnol",
+  "valueAsOriginal": "N"
+ },
+ "ITSTranslate.fr": {
+  "originalValue": "French",
+  "value": "Fran\u00e7ais",
+  "valueAsOriginal": "N"
+ },
+ "ITSTranslate.nl": {
+  "originalValue": "Dutch",
+  "value": "N\u00e9erlandais",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowHeading": {
+  "originalValue": "Login",
+  "value": "Connexion",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowIEWarning": {
+  "originalValue": "Internet Explorer is <b>NOT</b> supported for this website. <br>Please use a recent version of Microsoft Edge,<br>Google Chrome, Mozilla Firefox, Apple Safari or Opera.",
+  "value": "Internet Explorer n'est <b>pas</b> pris en charge pour ce site Web.<br>Veuillez utiliser une version r\u00e9cente de Microsoft Edge,<br>Google Chrome, Mozilla Firefox, Apple Safari ou Opera.",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowLoginButton": {
+  "originalValue": "\n                    Login\n                ",
+  "value": "\n                    Connexion\n                ",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowPassword": {
+  "originalValue": "Password",
+  "value": "Passe",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowPasswordForgotten": {
+  "originalValue": "Have you forgotten your\n                    password?",
+  "value": "Avez-vous oubli\u00e9 votre mot de passe?",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowSelectCompanyHeader": {
+  "originalValue": "\n                    <img src=\"images\\its.png\" style=\"width:64px;height:64px;vertical-align:text-bottom;\">\n                    Select the company you want to work with ",
+  "value": "\n                    <img src=\"images\\its.png\" style=\"width:64px;height:64px;vertical-align:text-bottom;\">S\u00e9lectionnez l'entreprise avec laquelle vous souhaitez travailler",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowSelectLanguageLabel": {
+  "originalValue": "Select other language",
+  "value": "S\u00e9lectionner une autre langue",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowUnknownBrowserWarning": {
+  "originalValue": "Your browser could not be detected and <br>may not work with this website.<br>Please use a recent version of Microsoft Edge,<br>Google Chrome, Mozilla Firefox, Apple Safari or Opera.",
+  "value": "Votre navigateur n'a pas pu \u00eatre d\u00e9tect\u00e9 et<br>peut ne pas fonctionner avec ce site Web.<br>Veuillez utiliser une version r\u00e9cente de Microsoft Edge,<br>Google Chrome, Mozilla Firefox, Apple Safari ou Opera.",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowUserName": {
+  "originalValue": "User name",
+  "value": "Nom d'utilisateur",
+  "valueAsOriginal": "N"
+ },
+ "LoginWindowWelcomeTo": {
+  "originalValue": "Welcome to",
+  "value": "Bienvenue \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditor-LanguageSelectLabel": {
+  "originalValue": "Mail template language",
+  "value": "Langage de mod\u00e8le de courrier",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorInterfaceEditHeader": {
+  "originalValue": "Edit e-mail templates",
+  "value": "Modifier les mod\u00e8les d'e-mail",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorLabel": {
+  "originalValue": "Body of this mail",
+  "value": "Corps de ce courrier",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorTemplateDescriptionHeaderMS": {
+  "originalValue": "Select, add or remove templates",
+  "value": "S\u00e9lectionnez, ajoutez ou supprimez des mod\u00e8les",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorTemplateType-O": {
+  "originalValue": "Other",
+  "value": "autre",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorTemplateType-PC": {
+  "originalValue": "Password reset mail for consultant",
+  "value": "Courrier de r\u00e9initialisation de mot de passe pour le consultant",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorTemplateType-PS": {
+  "originalValue": "Password reset mail for candidate",
+  "value": "Courrier de r\u00e9initialisation de mot de passe pour le candidat",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorTemplateType-S": {
+  "originalValue": "Session invitation mail",
+  "value": "Courrier d'invitation de session",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorTemplateTypeHeader": {
+  "originalValue": "Template type",
+  "value": "Type de mod\u00e8le",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorTestDescriptionLabel": {
+  "originalValue": "Description",
+  "value": "description",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditorTestSubjectLabel": {
+  "originalValue": "Subject",
+  "value": "Objet",
+  "valueAsOriginal": "N"
+ },
+ "MailTemplateEditor_ActionHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "MailTemplateEditor_WriterFieldsLabel": {
+  "originalValue": "Usable fields",
+  "value": "Champs utilisables",
+  "valueAsOriginal": "N"
+ },
+ "NavBarsAdminSidebarCompaniesLabel": {
+  "originalValue": "Organisation",
+  "value": "Organisation",
+  "valueAsOriginal": "Y"
+ },
+ "NavBarsAdminSidebarLogoutLabel": {
+  "originalValue": "Logout",
+  "value": "D\u00e9connexion",
+  "valueAsOriginal": "N"
+ },
+ "NavBarsAdminSidebarSessionsLabel": {
+  "originalValue": "Sessions",
+  "value": "Sessions",
+  "valueAsOriginal": "Y"
+ },
+ "NavBarsAdminSidebarSettingsLabel": {
+  "originalValue": "Settings",
+  "value": "Param\u00e8tres",
+  "valueAsOriginal": "N"
+ },
+ "NavBarsAdminSidebarSwitchboardLabel": {
+  "originalValue": "Switchboard",
+  "value": "Standard",
+  "valueAsOriginal": "N"
+ },
+ "NavBarsAdminSidebarTestAndReportsLabel": {
+  "originalValue": "Tests and Reports",
+  "value": "Tests et rapports",
+  "valueAsOriginal": "N"
+ },
+ "NavBarsAdminSidebarUsersLabel": {
+  "originalValue": "Candidates",
+  "value": "Candidats",
+  "valueAsOriginal": "N"
+ },
+ "NavbarsAdminLogoutButton": {
+  "originalValue": "Logout\n        ",
+  "value": "D\u00e9connexion\n        ",
+  "valueAsOriginal": "N"
+ },
+ "NavbarsLabelHeadingWelcome": {
+  "originalValue": "Welcome",
+  "value": "Bienvenue",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorEditActionHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "OrganisationEditorEditButtonBar_GrantCreditsButtonLabel": {
+  "originalValue": "Grant credits",
+  "value": "Cr\u00e9dits de subvention",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorEditButtonBar_SaveButtonLabel": {
+  "originalValue": "Save Organisation",
+  "value": "Enregistrer l'Organisation",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorEditButtonBar_SwitchToButtonLabel": {
+  "originalValue": "Switch to company",
+  "value": "Basculer vers l'entreprise",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorEditCreditInfoHeader": {
+  "originalValue": "Credit information",
+  "value": "Renseignements sur le cr\u00e9dit",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorEditKeyInfoHeader": {
+  "originalValue": "Key information",
+  "value": "Informations cl\u00e9s",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceAdministrativeIDLabel": {
+  "originalValue": "Administrative id",
+  "value": "ID d'administration",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceCompanyCountryLabel": {
+  "originalValue": "Organsation country",
+  "value": "Pays d'organsation",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceCompanyLicenseEndDateLabel": {
+  "originalValue": "License end date",
+  "value": "Date de fin de licence",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceContactEMailLabel": {
+  "originalValue": "Contact e-mail",
+  "value": "E-mail de contact",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceContactPersonLabel": {
+  "originalValue": "Contact person name",
+  "value": "Nom de la personne de contact",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceContactPhoneLabel": {
+  "originalValue": "Contact phone number",
+  "value": "Num\u00e9ro de t\u00e9l\u00e9phone de contact",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceCurrentCreditLevelLabel": {
+  "originalValue": "Current credit level",
+  "value": "Niveau de cr\u00e9dit actuel",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceInternationalVATNrLabel": {
+  "originalValue": "(International) VAT number",
+  "value": "International Num\u00e9ro de TVA",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceInvoiceAddressLabel": {
+  "originalValue": "Invoice address",
+  "value": "Adresse de la facture",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceInvoiceCurrencyLabel": {
+  "originalValue": "Invoice currency",
+  "value": "Devise de la facture",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceLowCreditWarningLevelLabel": {
+  "originalValue": "Low credit warning level",
+  "value": "Faible niveau d'avertissement de cr\u00e9dit",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceMailAddressLabel": {
+  "originalValue": "Mail (physical) address",
+  "value": "Adresse postale (physique)",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceOrganisationAllowNegativeCreditsHeader": {
+  "originalValue": "Allow negative credits",
+  "value": "Autoriser les cr\u00e9dits n\u00e9gatifs",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceOrganisationNameLabel": {
+  "originalValue": "Organisation name",
+  "value": "Nom de l'Organisation",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceOrganisationNoPublicTestsHeader": {
+  "originalValue": "No public tests",
+  "value": "Pas de tests publics",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceVATPercentageLabel": {
+  "originalValue": "VAT percentage",
+  "value": "Pourcentage de TVA",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationEditorInterfaceVisitingAddressLabel": {
+  "originalValue": "Visiting address",
+  "value": "Adresse de visite",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationInterfaceEditHeader": {
+  "originalValue": "Edit organisation",
+  "value": "Modifier l'Organisation",
+  "valueAsOriginal": "N"
+ },
+ "OrganisationListerInterfaceHeader": {
+  "originalValue": "Edit organisations",
+  "value": "Modifier les organisations",
+  "valueAsOriginal": "N"
+ },
+ "PasswordResetWindowBackButton": {
+  "originalValue": "\n                Cancel\n            ",
+  "value": "\n                Annuler\n            ",
+  "valueAsOriginal": "N"
+ },
+ "PasswordResetWindowButton": {
+  "originalValue": "\n                Reset password\n            ",
+  "value": "\n                R\u00e9initialiser le mot de passe\n            ",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditActionHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "PersonInterfaceEditButtonBar_ResetPasswordButtonLabel": {
+  "originalValue": "Reset password",
+  "value": "R\u00e9initialiser le mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditButtonBar_SaveButtonLabel": {
+  "originalValue": "Save person",
+  "value": "Sauver la personne",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditButtonBar_ShowSessionsButtonLabel": {
+  "originalValue": "Show person sessions",
+  "value": "Afficher les sessions des personnes",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditButtonBar_ViewPasswordButtonLabel": {
+  "originalValue": "View password",
+  "value": "Afficher le mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSelectHeader": {
+  "originalValue": "Person information",
+  "value": "Informations sur la personne",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateBirthDateLabel": {
+  "originalValue": "Birthdate",
+  "value": "Naissance",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateEMailLabel": {
+  "originalValue": "E-mail address / login",
+  "value": "Adresse E-mail/login",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateFirstNameLabel": {
+  "originalValue": "First\n            name",
+  "value": "Pr\u00e9nom",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateInitialsLabel": {
+  "originalValue": "Initials",
+  "value": "Initiales",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateLastNameLabel": {
+  "originalValue": "Last\n            name",
+  "value": "Nom de famille",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateSexFemaleLabel": {
+  "originalValue": "Female",
+  "value": "Femelle",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateSexLabel": {
+  "originalValue": "Sex",
+  "value": "Sexe",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateSexMaleLabel": {
+  "originalValue": "Male",
+  "value": "M\u00e2le",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionCandidateSexUnknownLabel": {
+  "originalValue": "Unknown or gender neutral",
+  "value": "Inconnu ou neutre entre les sexes",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionEditHeader": {
+  "originalValue": "Edit",
+  "value": "Modifier",
+  "valueAsOriginal": "N"
+ },
+ "PersonInterfaceEditSessionEditHeaderEMail": {
+  "originalValue": "\n    ...",
+  "value": "\n    ...",
+  "valueAsOriginal": "Y"
+ },
+ "PersonListerDelete-Alllabel": {
+  "originalValue": "\n                            Delete all archived persons that do NOT have a linked session\n                        ",
+  "value": "Supprimer toutes les personnes archiv\u00e9es qui n'ont PAS de session li\u00e9e",
+  "valueAsOriginal": "N"
+ },
+ "PersonListerDelete-CloseButton": {
+  "originalValue": "Close",
+  "value": "fermer",
+  "valueAsOriginal": "N"
+ },
+ "PersonListerDelete-OnlyThislabel": {
+  "originalValue": "\n                            Delete all archived persons including ALL their session data (IRREVERSIBLE! ALL DATA WILL BE PERMANENTLY DELETED.)\n                        ",
+  "value": "Supprimer toutes les personnes archiv\u00e9es, y compris TOUTES leurs donn\u00e9es de session (IRREVERSIBLE! TOUS LES DATA SERONT PERMANENTLY DELETED.)",
+  "valueAsOriginal": "N"
+ },
+ "PersonListerDelete-buttonlabel": {
+  "originalValue": "Delete persons",
+  "value": "Supprimer les personnes",
+  "valueAsOriginal": "N"
+ },
+ "PersonListerDeleteButtonLabel": {
+  "originalValue": "Delete persons currently listed",
+  "value": "Supprimer les personnes actuellement r\u00e9pertori\u00e9es",
+  "valueAsOriginal": "N"
+ },
+ "PersonListerDeleteLabel": {
+  "originalValue": "What do you want to delete?",
+  "value": "Que voulez-vous supprimer?",
+  "valueAsOriginal": "N"
+ },
+ "PersonListerInterfaceEditSessionEditHeader": {
+  "originalValue": "Overview of candidates",
+  "value": "Aper\u00e7u des candidats",
+  "valueAsOriginal": "N"
+ },
+ "PersonListerInterfaceEditSessionEditHeaderStatus": {
+  "originalValue": "gearchiveerde",
+  "value": "le r\u00e9ducteur",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditGraph_RemarksLabel": {
+  "originalValue": "Remarks (only shown\n                    here)",
+  "value": "Remarques (seulement illustr\u00e9 ici)",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditHeader": {
+  "originalValue": "Report editor",
+  "value": "Editeur de rapports",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditSelectHeader": {
+  "originalValue": "Report definition section",
+  "value": "Section de d\u00e9finition de rapport",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditSelectReportHeader": {
+  "originalValue": "Report editor",
+  "value": "Editeur de rapports",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditSelectReportHeader2": {
+  "originalValue": "Select a report to edit for",
+  "value": "S\u00e9lectionnez un rapport \u00e0 modifier pour",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditSelectReportHeader2Test": {
+  "originalValue": "THBTK",
+  "value": "Le THBTK",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditSelectReportList1": {
+  "originalValue": " list is loading ...",
+  "value": " liste est en cours de chargement...",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditSelectTestHeader": {
+  "originalValue": "Report editor",
+  "value": "Editeur de rapports",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditSelectTestHeader2": {
+  "originalValue": "Select a test to edit the reports for",
+  "value": "S\u00e9lectionnez un test pour modifier les rapports pour",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditSelectTestList1": {
+  "originalValue": " list is loading ...",
+  "value": " liste est en cours de chargement...",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditTabGraphBuilderHeader": {
+  "originalValue": "Select graph",
+  "value": "S\u00e9lectionner un graphique",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEditTabReportWriter_ActionHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "ReportTemplateInterfaceEditTabReportWriter_PreScriptHeader": {
+  "originalValue": "Script run before the report",
+  "value": "Script ex\u00e9cut\u00e9 avant le rapport",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_ActiveLabel": {
+  "originalValue": "Report can be\n                used",
+  "value": "Le rapport peut \u00eatre utilis\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_ExplanationLabel": {
+  "originalValue": "Explanation",
+  "value": "Explication",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_GraphFieldsLabel": {
+  "originalValue": "Usable fields",
+  "value": "Champs utilisables",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_LanguageSelectLabel": {
+  "originalValue": "Report language",
+  "value": "Langue du rapport",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_NameLabel": {
+  "originalValue": "Report name",
+  "value": "Nom du rapport",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_RemarksLabel": {
+  "originalValue": "Remarks (only shown\n                here)",
+  "value": "Remarques (seulement illustr\u00e9 ici)",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_ReportWriterFieldsLabel": {
+  "originalValue": "Usable fields",
+  "value": "Champs utilisables",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_ReportWriterLabel": {
+  "originalValue": "Report text (see below for an explanation on fields that can be used)",
+  "value": "Texte du rapport (voir ci-dessous pour une explication sur les champs qui peuvent \u00eatre utilis\u00e9s)",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_TabGraphs": {
+  "originalValue": "Graph builder",
+  "value": "G\u00e9n\u00e9rateur de graphiques",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_TabReportInformation": {
+  "originalValue": "Report information",
+  "value": "Informations sur le rapport",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceEdit_TabReportWriter": {
+  "originalValue": "Report writer",
+  "value": "R\u00e9dacteur de rapport",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateInterfaceGraph_NameLabel": {
+  "originalValue": "Graph name",
+  "value": "Nom du graphique",
+  "valueAsOriginal": "N"
+ },
+ "ReportTemplateLocalPublisherInterfaceEditHeader": {
+  "originalValue": "Publish reports for usage by other organisations on this server",
+  "value": "Publier des rapports pour utilisation par d'autres organisations sur ce serveur",
+  "valueAsOriginal": "N"
+ },
+ "ResetPasswordInterfaceEditSessionEditHeader": {
+  "originalValue": "Reset password",
+  "value": "R\u00e9initialiser le mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "ResetPasswordInterfaceInformationNew1Label": {
+  "originalValue": "New password",
+  "value": "Nouveau mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "ResetPasswordInterfaceInformationNew2Label": {
+  "originalValue": "Retype new password",
+  "value": "Retapez le nouveau mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "ResetPasswordInterfaceInformationOldLabel": {
+  "originalValue": "Old password",
+  "value": "Ancien mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "ScreenTemplateLocalPublisherInterfaceEditHeader": {
+  "originalValue": "Publish screen templates for usage by other organisations on this server",
+  "value": "Publier des mod\u00e8les d'\u00e9cran pour utilisation par d'autres organisations sur ce serveur",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsActions-ActionsHeader": {
+  "originalValue": "Actions",
+  "value": "Actions",
+  "valueAsOriginal": "Y"
+ },
+ "ServerSettingsActions-installButton-label": {
+  "originalValue": "Install open source publics",
+  "value": "Installer des publics open source",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-CompanyName-lbl": {
+  "originalValue": "Company name",
+  "value": "Nom de l'entreprise",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-CompanyName-val": {
+  "originalValue": "Company name",
+  "value": "Nom de l'entreprise",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-ITSLimitations": {
+  "originalValue": "ITS consultant limitation settings",
+  "value": "Param\u00e8tres de limitation des consultants EN SI",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-LegalCopyright-lbl": {
+  "originalValue": "Copyright message",
+  "value": "Message sur le droit d'auteur",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-LegalCopyright-val": {
+  "originalValue": "Copyright message",
+  "value": "Message sur le droit d'auteur",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-LegalStuff": {
+  "originalValue": "Legal notices",
+  "value": "Avis juridiques",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-Mail": {
+  "originalValue": "Mail address settings",
+  "value": "Param\u00e8tres d'adresse mail",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-MailServer": {
+  "originalValue": "Mail server settings",
+  "value": "Param\u00e8tres du serveur de messagerie",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-MaxNumberOfConsulants-lbl": {
+  "originalValue": "Max number of consultants",
+  "value": "Nombre maximum de consultants",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-MaxNumberOfConsulants-val": {
+  "originalValue": "Maximum number of consultant accounts per customer (enter a number or leave empty for unlimited)",
+  "value": "Nombre maximum de comptes-conseil par client (entrez un num\u00e9ro ou laissez vide pour un montant illimit\u00e9)",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPPassword-lbl": {
+  "originalValue": "SMTP Password",
+  "value": "Mot de passe SMTP",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPPassword-val": {
+  "originalValue": "Enter the SMTP user password to login to the SMTP server",
+  "value": "Entrez le mot de passe utilisateur SMTP pour vous connecter au serveur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPPort-lbl": {
+  "originalValue": "SMTP Port",
+  "value": "Port SMTP",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPPort-val": {
+  "originalValue": "Enter the SMTP Port name",
+  "value": "Entrez le nom SMTP Port",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPSender-lbl": {
+  "originalValue": "SMTP sender",
+  "value": "Exp\u00e9diteur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPSender-val": {
+  "originalValue": "Enter a mail address as the default senders address",
+  "value": "Entrez une adresse mail comme l'adresse des exp\u00e9diteurs par d\u00e9faut",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPServer-lbl": {
+  "originalValue": "SMTP Server",
+  "value": "Serveur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPServer-val": {
+  "originalValue": "Enter the SMTP server name",
+  "value": "Entrez le nom de serveur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPUseTLS-lbl": {
+  "originalValue": "SMTP UseTLS",
+  "value": "Utilisation SMTPTLS",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPUseTLS-val": {
+  "originalValue": "Enter the SMTP UseTLS flag value (T or F)",
+  "value": "Entrez la valeur du drapeau SMTP UseTLS (T ou F)",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPUser-lbl": {
+  "originalValue": "SMTP User",
+  "value": "Utilisateur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-SMTPUser-val": {
+  "originalValue": "Enter the SMTP User name to login to the SMTP server",
+  "value": "Entrez le nom d'utilisateur SMTP pour vous connecter au serveur SMTP",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-TranslateKey-lbl": {
+  "originalValue": "Microsoft Azure translation key",
+  "value": "Cl\u00e9 de traduction Microsoft Azure",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-TranslateKey-val": {
+  "originalValue": "Enter the Microsoft Azure translation key to enable translation services",
+  "value": "Entrez la cl\u00e9 de traduction Microsoft Azure pour activer les services de traduction",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsDiv-Translation": {
+  "originalValue": "Translation settings",
+  "value": "Param\u00e8tres de traduction",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsInterfaceEditHeader": {
+  "originalValue": "Edit server settings (server defaults)",
+  "value": "Modifier les param\u00e8tres du serveur (par d\u00e9faut du serveur)",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsLanguageTemplate-ActionsHeader": {
+  "originalValue": "Translations",
+  "value": "Traductions",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsLanguageTemplate_SaveButtonLabel": {
+  "originalValue": "Install all translations",
+  "value": "Installer toutes les traductions",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsOrderByMailAddress": {
+  "originalValue": "Enter a mail address",
+  "value": "Entrez une adresse mail",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsOrderByMailAddressLabel": {
+  "originalValue": "Send credit order by e-mail to",
+  "value": "Envoyer une commande de cr\u00e9dit par e-mail \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsPublicsInterfaceEditHeader": {
+  "originalValue": "Install or update from open source repo",
+  "value": "Installer ou mettre \u00e0 jour \u00e0 partir de repo open source",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsPublicsReportTemplate-ActionsHeader": {
+  "originalValue": "Report templates",
+  "value": "Mod\u00e8les de rapport",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsPublicsReportTemplate_SaveButtonLabel": {
+  "originalValue": "Install all report templates",
+  "value": "Installer tous les mod\u00e8les de rapport",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsPublicsTestScreenTemplate-ActionsHeader": {
+  "originalValue": "Test screen templates",
+  "value": "Mod\u00e8les d'\u00e9cran de test",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsPublicsTestScreenTemplate_SaveButtonLabel": {
+  "originalValue": "Install all test screen templates",
+  "value": "Installer tous les mod\u00e8les d'\u00e9cran de test",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsPublicsTestTemplate-ActionsHeader": {
+  "originalValue": "Test templates",
+  "value": "Mod\u00e8les de test",
+  "valueAsOriginal": "N"
+ },
+ "ServerSettingsPublicsTestTemplate_SaveButtonLabel": {
+  "originalValue": "Install all test templates",
+  "value": "Installer tous les mod\u00e8les de test",
+  "valueAsOriginal": "N"
+ },
+ "SessionListerController.SessionStatusCommon": {
+  "originalValue": "available in the system",
+  "value": "disponible dans le syst\u00e8me",
+  "valueAsOriginal": "N"
+ },
+ "SessionListerController.SessionStatusDone": {
+  "originalValue": "ready for reporting",
+  "value": "pr\u00eat pour le reporting",
+  "valueAsOriginal": "N"
+ },
+ "SessionListerInterfaceEditSessionEditHeader": {
+  "originalValue": "Session overview for sessions that are",
+  "value": "Aper\u00e7u de session pour les sessions qui sont",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditHeader": {
+  "originalValue": "Send mail for this session",
+  "value": "Envoyer du courrier pour cette session",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailBodyLabel": {
+  "originalValue": "Body of this mail",
+  "value": "Corps de ce courrier",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailCc": {
+  "originalValue": "Enter a mail address to send a copy of this mail to",
+  "value": "Entrez une adresse mail pour envoyer une copie de ce courrier \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailCcLabel": {
+  "originalValue": "Send a copy of this mail to",
+  "value": "Envoyer une copie de ce courrier \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailCopyMeLabel": {
+  "originalValue": "Send me a copy of this mail",
+  "value": "Envoyez-moi une copie de ce courrier",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailFrom": {
+  "originalValue": "The email address that will receive replies from the person receiving the e-mail",
+  "value": "L'adresse e-mail qui recevra les r\u00e9ponses de la personne qui re\u00e7oit le courriel",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailFromLabel": {
+  "originalValue": "Reply address",
+  "value": "Adresse de r\u00e9ponse",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailSubject": {
+  "originalValue": "Enter a subject for this mail",
+  "value": "Entrez un sujet pour ce courrier",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailSubjectLabel": {
+  "originalValue": "Subject of this mail",
+  "value": "Objet de ce courrier",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailTo": {
+  "originalValue": "Enter a mail address to send this mail to",
+  "value": "Entrez une adresse mail pour envoyer ce courrier \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionEditMailToLabel": {
+  "originalValue": "Send mail to",
+  "value": "Envoyer du courrier \u00e0",
+  "valueAsOriginal": "N"
+ },
+ "SessionMailerInterfaceSessionSendButtonLabel": {
+  "originalValue": "Send mail now",
+  "value": "Envoyer du courrier maintenant",
+  "valueAsOriginal": "N"
+ },
+ "SessionNewEditor.NoTestsYet": {
+  "originalValue": "No tests added yet",
+  "value": "Aucun test n'a encore \u00e9t\u00e9 ajout\u00e9",
+  "valueAsOriginal": "N"
+ },
+ "SessionNewEditor.SelectATest": {
+  "originalValue": "Select a questionnaire to add to the session",
+  "value": "S\u00e9lectionner un questionnaire \u00e0 ajouter \u00e0 la session",
+  "valueAsOriginal": "N"
+ },
+ "SessionViewAnswersInterfaceSessionEditHeader": {
+  "originalValue": "Check session test answers",
+  "value": "V\u00e9rifier les r\u00e9ponses au test de session",
+  "valueAsOriginal": "N"
+ },
+ "SessionViewReportsInterfaceSessionEditHeader": {
+  "originalValue": "View test reports",
+  "value": "Afficher les rapports de test",
+  "valueAsOriginal": "N"
+ },
+ "SessionViewReportsReportHeader": {
+  "originalValue": "Report",
+  "value": "rapport",
+  "valueAsOriginal": "N"
+ },
+ "SessionViewReportsSelectHeader": {
+  "originalValue": "Available reports",
+  "value": "Rapports disponibles",
+  "valueAsOriginal": "N"
+ },
+ "SessionViewReportsSelectHeaderDropdownButton": {
+  "originalValue": "\n        Select your report\n    ",
+  "value": "S\u00e9lectionnez votre rapport",
+  "valueAsOriginal": "N"
+ },
+ "TestTemplateLocalPublisherInterfaceEditHeader": {
+  "originalValue": "Publish tests for usage by other organisations on this server",
+  "value": "Publier des tests d'utilisation par d'autres organisations sur ce serveur",
+  "valueAsOriginal": "N"
+ },
+ "UserName": {
+  "originalValue": "New password",
+  "value": "Nouveau mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "UserNameReset": {
+  "originalValue": "E-mail",
+  "value": "courriel",
+  "valueAsOriginal": "N"
+ },
+ "UserPreferencesPortlet.ChangePassword": {
+  "originalValue": "Change my password",
+  "value": "Changer mon mot de passe",
+  "valueAsOriginal": "N"
+ },
+ "UserPreferencesPortlet.ManageConsultants": {
+  "originalValue": "Manage consultants",
+  "value": "G\u00e9rer les consultants",
+  "valueAsOriginal": "N"
+ },
+ "UserPreferencesPortlet.ManageOrganisations": {
+  "originalValue": "Manage organisations",
+  "value": "G\u00e9rer les organisations",
+  "valueAsOriginal": "N"
+ },
+ "js.MasterTag": {
+  "originalValue": "[centrally managed]",
+  "value": "[gestion centralis\u00e9e]",
+  "valueAsOriginal": "N"
+ }
+}
